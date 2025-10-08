@@ -15,15 +15,15 @@ private:
 public:
 	planet();
 	planet(string, int, char, bool);
-	void setName();
-	void setOrbit();
-	void setplanetType();
-	void setMoon();
+	void setName(string);
+	void setOrbit(int);
+	void setplanetType(char);
+	void setMoon(bool);
 	string getName();
 	int getOrbit();
-	char getType();
+	string getType();
 	bool getMoon();
-	void Print();
+	void print();
 
 	void compareYear(planet& planet2);
 
