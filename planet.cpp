@@ -53,13 +53,13 @@ void planet::print()
 	cout << "Moon: " << (moon ? "Yes" : "No") << endl << endl;
 }
 
-void planet::compareYear(planet& planet2)
+int planet::compareYear(planet& planet2)
 {
 	if (orbit > planet2.orbit)
-		cout << name << " has a slower orbit than " << planet2.name <<" by: "<< (orbit-planet2.orbit) << " days"<< endl;
+		return -1;
 	else if (orbit < planet2.orbit)
-		cout << name << " has a faster orbit than " << planet2.name << " by: "<< (planet2.orbit - orbit)<< " days"<<endl;
+		return 1;
 	else
-		cout << name << " has the same orbit as " << planet2.name << endl;
+		return 0;
 }
 
