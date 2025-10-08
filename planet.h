@@ -25,7 +25,7 @@ public:
 	bool getMoon();
 	void print();
 
-	void compareYear(planet& planet2);
+	int compareYear(planet& planet2);
 
 
 };
